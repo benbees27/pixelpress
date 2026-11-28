@@ -1,4 +1,5 @@
 # pixelpress
+**Live: [https://benbees27.github.io/pixelpress/](https://benbees27.github.io/pixelpress/)**
 
 Compress, resize and convert images **in your browser**, and strip the hidden GPS location and camera details phones embed in photos. Nothing is uploaded: the images never leave your device.
 
