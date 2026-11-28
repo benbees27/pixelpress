@@ -1,0 +1,16 @@
+node_modules/
+target/
+dist/
+build/
+.venv/
+__pycache__/
+*.db
+*.sqlite
+*.db-wal
+*.db-shm
+*.aof
+.env*
+*.log
+.godot/
+*.exe
+*.zip

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pixelpress · compress & clean images in your browser</title>
+  <meta name="description" content="Compress, resize and convert images to WebP/JPEG/PNG, and strip hidden GPS location, without uploading anything.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>pixelpress</h1>
+    <p>Shrink, resize and convert images, and strip the hidden location data phones embed in photos. <strong>Everything happens on your device; nothing is uploaded.</strong></p>
+  </header>
+
+  <main>
+    <label id="drop" class="drop" tabindex="0">
+      <input id="files" type="file" accept="image/*" multiple hidden>
+      <span class="big">Drop images here</span>
+      <span>or click to choose · or paste with Ctrl+V</span>
+    </label>
+
+    <section class="settings" aria-label="Output settings">
+      <label>Format
+        <select id="format">
+          <option value="image/webp">WebP (smallest)</option>
+          <option value="image/jpeg">JPEG (works everywhere)</option>
+          <option value="image/png">PNG (lossless)</option>
+          <option value="same">Same as original</option>
+        </select>
+      </label>
+      <label>Quality <output id="quality-out">80</output>
+        <input id="quality" type="range" min="30" max="100" value="80">
+      </label>
+      <label>Max size
+        <select id="max">
+          <option value="0">Keep original</option>
+          <option value="3840">3840 px (4K)</option>
+          <option value="2560">2560 px</option>
+          <option value="1920" selected>1920 px (Full HD)</option>
+          <option value="1280">1280 px</option>
+          <option value="800">800 px</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="summary" class="summary" hidden>
+      <span id="totals"></span>
+      <span class="actions">
+        <button id="clear" class="ghost">Clear</button>
+        <button id="zip">Download all (.zip)</button>
+      </span>
+    </section>
+
+    <ul id="results" class="results" aria-live="polite"></ul>
+  </main>
+
+  <footer>Open source · no uploads, no tracking, no account</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
